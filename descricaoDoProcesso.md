@@ -67,7 +67,7 @@ Todos da equipe são membros do Time de Desenvolvimento e participam do auto-ger
 |------------------|---------------------------|
 | Luan Santos      | Product Owner & Time Dev. |  
 | Gésio de Moura   | Scrum Master & Time Dev.  |
-| Matheus Vinícius | Time de Desenvolvimento   |
+| Matheus Vinícius | Product Owner & Time Dev. |
 | Ariel Wesley     | Time de Desenvolvimento   |
 
 ##### Atribuições do Product Owner
