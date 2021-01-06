@@ -2,6 +2,7 @@
 
 ## Fluxo principal de venda:
 
+Ator: Usuario
 | UC  |  | Decrição|
 |-----|-----------|-- |
 |  uc01  |      criar conta     | o usuário cria conta no sistema, com seu **nome**, **nome de usuário**, **e-mail**, **senha** e **confirmação de senha**. |
@@ -22,3 +23,12 @@
 |  uc16  |           | |
 |  uc17  |           | |
 |  uc18  |           | |
+
+Ator: Admin
+|  uca01  |           | |
+|  uca02  |           | |
+|  uca03  |           | |
+|  uca04  |           | |
+|  uca05  |           | |
+|  uca06  |           | |
+|  uca07  |           | |
