@@ -12,7 +12,7 @@ Ator: Usuário
 |  uc05  |    buscar anuncio    | o usuário busca **anuncio** por **nome do evento**. |
 |  uc06  |      criar anuncio     | o usuário cria **anuncio**. |
 |  uc07  |     editar anuncio      | o usuário edita **anuncio** que tenha autenticidade e que seja existente. |
-|  uc08  |     deletar anuncio      | o usuário delete **anuncio** que tenha autenticidade e que seja existente.|
+|  uc08  |     excluir anuncio      | o usuário delete **anuncio** que tenha autenticidade e que seja existente.|
 |  uc09  |     visualizar anuncio      | o usuário visualiza **anuncio** selecionando-o no mapa. |
 |  uc10  |     contatar vendedor      | o usuário contata **vendedor** por meio de suas **redes sociais**. |
 |  uc11  | visualizar perfil do vendedor | o usuário visualiza **perfil do vendedor** a partir do **anuncio**. |
@@ -35,6 +35,6 @@ Ator: Admin
 |  uca06  |    buscar anúncios    | o admin busca **anuncio** por nome do evento. |
 |  uca07  |      criar anúncios     | o admin cria **anúncios**. |
 |  uca08  |     editar anúncios      | o admin edita **anúncios**. |
-|  uca09  |     deletar anúncios    | o admin deleta **anúncios** que seja existente.|
+|  uca09  |     excluir anúncios    | o admin deleta **anúncios** que seja existente.|
 |  uca10  |     visualizar anúncios      | o admin visualiza **anúncios** selecionando-o no mapa. |
 |  uca11  | visualizar perfil do vendedor | o admin visualiza **perfil do vendedor** a partir do **anuncio**. |
