@@ -1,11 +1,6 @@
 # App Nos Preços
 
-## Fluxo principal:
+[Diagrama de Caso de Uso](https://whimsical.com/diagrama-de-caso-de-uso-STJdVbQQEsmWMu4fhA9wJX)
 
-1. O **vendedor** anuncia um ingresso
-1. O **comprador** procura por eventos
-1. O **comprador** escolhe o melhor local de compra e melhor **vendedor**
-1. O **comprador** entra em contato com o **vendedor** e realiza a compra
-1. O **comprador** avalia o **vendedor**
-1. O **sistema** retira o anúncio do ingresso
 
+[Diagrama de Classes](https://whimsical.com/diagrama-de-classes-G9n2pS5DCDQD4ChQgs6itc)
